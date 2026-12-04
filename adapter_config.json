@@ -1,0 +1,15 @@
+{
+  "base_model": "Qwen/Qwen3-0.6B",
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "tensors": 224,
+  "train_examples": 8975,
+  "final_loss": 1.4045165379842122
+}
